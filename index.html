@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src 'self'; font-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>光川集｜設計預覽</title>
+<meta name="description" content="光川集：新世代整合策略團隊。活動與市集企劃、整合行銷、印刷製作、網站建置、數位系統與專案整合。">
+<meta property="og:title" content="光川集｜新世代整合策略團隊">
+<meta property="og:description" content="洞察局勢、整合資源、創造影響。不只讓理念被看見，更要讓理念產生改變。">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="光川集">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<style>
+@font-face{font-family:"MGJ Serif";font-weight:700;src:url(assets/title-font.woff2) format("woff2")}
+:root{--cream:#f4f1e8;--logo-bg:#f8f3e9;--gold:#c89b3c;--gold-ink:#7d5c14;--green:#1f4d3a;--ink:#26342d;--muted:#56635b;--card:#fdfcf8;--tint:#ece7d8;--line:#dcd5c2;
+  --serif:"MGJ Serif","Noto Serif TC","Noto Serif CJK TC","Songti TC",serif}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--cream);color:var(--ink);line-height:1.8;font-size:16.5px;font-family:"Noto Sans TC","Noto Sans CJK TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;line-break:strict;overflow-wrap:break-word}
+h1,h2,h3{font-family:var(--serif);font-weight:700;color:var(--green);line-height:1.35;margin:0 0 .5em;text-wrap:balance}
+h1{font-size:clamp(2rem,4.8vw,3.3rem)}
+h2{font-size:clamp(1.5rem,3.2vw,2rem)}
+h3{font-size:1.3rem}
+h4{margin:0 0 4px;font-size:.95rem;color:var(--green)}
+p{margin:0 0 1em}
+a{color:var(--green)}
+img{display:block;width:100%;height:auto}
+.wrap{width:100%;max-width:1160px;margin:0 auto;padding:0 28px}
+section{padding:56px 0}
+.nb{display:inline-block}
+.kicker{display:flex;align-items:center;gap:10px;font-size:.82rem;font-weight:700;letter-spacing:.2em;color:var(--gold-ink);margin-bottom:12px}
+.kicker::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 5px rgba(200,155,60,.22);flex:none}
+.lead{font-size:1.07rem;color:var(--muted);max-width:40em}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:8px 12px;z-index:9}
+.draft{background:var(--tint);color:var(--muted);font-size:.78rem;text-align:center;padding:4px 14px;line-height:1.6}
+
+header{position:sticky;top:0;z-index:5;background:var(--logo-bg);border-bottom:2px solid var(--gold)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding-top:10px;padding-bottom:10px}
+.brand{display:block;flex:none;line-height:0}
+.brand img{width:auto;height:84px}
+footer .brand{display:inline-block;background:var(--logo-bg);border-radius:14px;padding:12px 18px}
+footer .brand img{height:120px}
+.emblem{margin:0;background:var(--logo-bg);border:1px solid var(--line);border-radius:22px;padding:26px 22px}
+.emblem img{max-width:430px;margin:0 auto}
+nav{display:flex;gap:6px}
+nav a{display:block;text-decoration:none;font-weight:700;font-size:.93rem;padding:7px 14px;border-radius:99px;white-space:nowrap;color:var(--ink)}
+nav a:hover{background:var(--tint)}
+nav a[aria-current="page"]{background:var(--green);color:#fff}
+
+.btn{display:inline-block;border:1.5px solid var(--green);border-radius:99px;padding:10px 24px;font:inherit;font-size:.95rem;font-weight:700;text-decoration:none;cursor:pointer;background:transparent;color:var(--green)}
+.btn:hover{background:var(--tint)}
+.btn.solid{background:var(--green);color:#fff}
+.btn.solid:hover{background:#163a2b}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
+
+.intro{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center;padding-top:40px;padding-bottom:26px}
+.intro h1{margin:0}
+.intro h1 em{font-style:normal;box-shadow:inset 0 -.28em rgba(200,155,60,.38)}
+.intro p{margin:18px 0 0;color:var(--muted)}
+.scene{margin:0;border-radius:18px;overflow:hidden;background:var(--tint);position:relative}
+.cap{font-size:.76rem;color:var(--muted);text-align:right;margin:6px 0 0}
+
+.beats{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;counter-reset:b}
+.beats div{border-top:3px solid var(--gold);padding-top:14px}
+.beats p{color:var(--muted);margin:0;font-size:.95rem}
+.tint{background:var(--tint)}
+
+.needs{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:26px}
+.need{display:flex;flex-direction:column;text-decoration:none;color:var(--ink);background:var(--card);border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+.need:hover{border-color:var(--gold);box-shadow:0 8px 22px rgba(125,92,20,.14)}
+.need img{aspect-ratio:12/8.5}
+.need span{display:block;padding:14px 16px 18px;flex:1;line-height:1.65}
+.need small{display:block;font-size:.82rem;color:var(--gold-ink);font-weight:700}
+.need b{display:block;font-family:var(--serif);font-size:1.12rem;color:var(--green);margin:2px 0 8px}
+.need i{display:block;font-style:normal;font-size:.86rem;color:var(--muted)}
+.wide{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-top:18px;padding:22px 26px;border-radius:14px;background:var(--card);border:1px solid var(--line);border-left:6px solid var(--gold)}
+.wide p{margin:0;color:var(--muted)}
+.wide h3{margin:0 0 4px}
+
+.pending{display:inline-block;font-size:.73rem;font-weight:700;border:1px dashed var(--gold-ink);border-radius:5px;padding:0 7px;color:var(--gold-ink);white-space:nowrap;vertical-align:middle;line-height:1.75}
+.note{font-size:.85rem;color:var(--muted)}
+.tag{display:inline-block;font-size:.77rem;font-weight:700;border-radius:99px;background:var(--tint);color:var(--green);padding:1px 11px;margin:0 6px 8px 0}
+
+.jump{display:flex;gap:8px;flex-wrap:wrap}
+.jump a{font-size:.9rem;font-weight:700;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:99px;padding:5px 15px}
+.service{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;padding:44px 0;border-top:1px solid var(--line);scroll-margin-top:122px}
+.service figure{margin:0;align-self:start}
+.service figure img{border-radius:14px}
+.problem{font-size:.86rem;font-weight:700;color:var(--gold-ink);margin:0 0 4px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:6px 0 16px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 18px}
+.box ul{margin:0;padding-left:1.15em;font-size:.93rem}
+.sub{border-top:2px solid var(--gold);margin-top:22px;padding-top:16px;scroll-margin-top:122px}
+table{width:100%;border-collapse:collapse;font-size:.88rem;margin:4px 0 10px}
+th,td{text-align:left;padding:7px 8px 7px 0;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--green)}
+
+.cases{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:28px}
+.case{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.case figure{margin:0;position:relative}
+.case img{aspect-ratio:16/10;object-fit:cover}
+.case figcaption{position:absolute;left:12px;top:12px;background:var(--card);color:var(--gold-ink);font-size:.75rem;font-weight:700;border-radius:99px;padding:2px 12px}
+.case .body{padding:18px 20px 20px}
+.case dl{margin:0;font-size:.93rem}
+.case dt{font-weight:700;color:var(--green);margin-top:8px}
+.case dd{margin:0}
+
+.story{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.values{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.swatches{display:flex;gap:14px;flex-wrap:wrap;margin-top:12px}
+.sw{width:120px;font-size:.78rem;line-height:1.5}
+.sw i{display:block;height:58px;border-radius:10px;border:1px solid var(--line);margin-bottom:5px}
+
+form{max-width:900px}
+fieldset{border:1px solid var(--line);border-radius:14px;background:var(--card);padding:16px 20px 18px;margin:0 0 18px;min-width:0}
+legend{font-family:var(--serif);font-weight:700;font-size:1.08rem;color:var(--green);padding:0 10px;background:var(--card);border-radius:8px}
+.pick{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.opt{display:flex;gap:10px;align-items:flex-start;border:1.5px solid var(--line);border-radius:10px;padding:12px;cursor:pointer;line-height:1.5}
+.opt:has(input:checked){border-color:var(--green);background:#eef2e8}
+.opt input,.checks input{width:18px;height:18px;flex:none;margin:3px 0 0;accent-color:var(--green)}
+.opt small{display:block;color:var(--muted);font-size:.79rem}
+.checks{display:flex;flex-wrap:wrap;gap:8px 20px;margin-bottom:12px}
+.checks label{display:flex;gap:7px;align-items:flex-start}
+.field{display:block;font-weight:700;font-size:.92rem;margin-bottom:10px}
+select,textarea{display:block;width:100%;font:inherit;font-size:16px;margin-top:4px;padding:9px 10px;border:1px solid #8d948a;border-radius:8px;background:#fff;color:var(--ink)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.error{color:#99321c;font-weight:700}
+#result{max-width:900px;margin-top:26px;background:var(--card);border:2px solid var(--gold);border-radius:14px;padding:22px;scroll-margin-top:150px}
+#summary{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;font-size:.93rem;background:var(--cream);border-radius:10px;padding:14px;margin:0 0 12px}
+
+footer{background:var(--tint);border-top:2px solid var(--gold);padding:36px 0;font-size:.9rem}
+footer dl{align-content:center;display:grid;grid-template-columns:7.5em 1fr;gap:4px;margin:0}
+footer dd{margin:0}
+[hidden]{display:none!important}
+
+@media (max-width:980px){.needs{grid-template-columns:1fr 1fr}}
+@media (max-width:760px){
+  body{font-size:16px}
+  .wrap{padding:0 18px}
+  .bar{justify-content:center;row-gap:4px;padding-top:6px;padding-bottom:6px}
+  nav{width:100%;justify-content:space-between;gap:0}
+  nav a{padding:6px 9px;font-size:.88rem}
+  section{padding:40px 0}
+  .intro,.service,.story,.cols,.cases,.values,.two,.beats{grid-template-columns:1fr}
+  .intro{gap:14px;padding-top:26px;padding-bottom:18px}
+  .beats{gap:18px}
+  .service{gap:18px;padding:32px 0}
+  .pick{grid-template-columns:1fr 1fr}
+  .brand img{height:62px}
+  .emblem{order:-1;padding:14px}
+  .emblem img{max-width:270px}
+  .service,.sub{scroll-margin-top:134px}
+}
+@media (max-width:520px){.needs{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要內容</a>
+<div class="draft">設計預覽｜服務內容待確認</div>
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#home"><img src="assets/logo.png" width="662" height="640" alt="光川集"></a>
+    <nav aria-label="主選單">
+      <a href="#home" data-nav="home">首頁</a>
+      <a href="#services" data-nav="services">服務</a>
+      <a href="#cases" data-nav="cases">案例示意</a>
+      <a href="#about" data-nav="about">品牌理念</a>
+      <a href="#inquiry" data-nav="inquiry">詢價</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+
+<div class="view" data-view="home" data-title="首頁">
+  <div class="wrap intro">
+    <div>
+      <span class="kicker">新世代整合策略團隊</span>
+      <h1><span class="nb">不只讓理念被看見，</span><br><span class="nb">更要讓理念<em>產生改變</em>。</span></h1>
+      <p>洞察局勢、整合資源、創造影響。從活動企劃、整合行銷、印刷與網站，到天天用得上的系統工具，我們把散落的需求整理成做得到的下一步。</p>
+      <div class="btns"><a class="btn solid" href="#inquiry">說說您想改變什麼</a><a class="btn" href="#services">看我們能做什麼</a></div>
+    </div>
+    <figure class="emblem"><img src="assets/logo.png" width="662" height="640" alt="光川集標誌：扇形之中有旭日、川流與店舖"></figure>
+  </div>
+  <div class="wrap">
+    <figure class="scene"><picture><source media="(max-width:760px)" srcset="assets/hero-tall.jpg"><img src="assets/hero-wide.jpg" width="1700" height="850" alt="陽光下的市集模型：條紋帆布攤位、往來的人群，地面一條金線把各攤串在一起"></picture></figure>
+    <p class="cap">市集與活動，是聚集人與資源的場景之一・電腦合成示意，非實際活動照片</p>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <span class="kicker">我們怎麼做事</span>
+      <h2><span class="nb">先看清楚，</span><span class="nb">再把對的人湊在一起</span></h2>
+      <div class="beats">
+        <div><h3>洞察局勢</h3><p>先弄清楚現場：誰需要什麼、卡在哪一步、哪些力氣其實白花了。</p></div>
+        <div><h3>整合資源</h3><p>場地、攤商、製作、內容與系統排進同一張清單，避免各做各的。</p></div>
+        <div><h3>創造影響</h3><p>事先約定「做到什麼算有改變」，活動結束後回頭檢視，而不只是拍照收工。</p></div>
+      </div>
+          </div>
+  </section>
+
+  <section class="tint">
+    <div class="wrap">
+      <span class="kicker">您現在想解決什麼？</span>
+      <h2>從問題出發，不從品項出發</h2>
+      <div class="needs">
+        <a class="need" href="#services/market"><img src="assets/v-gather.jpg" width="1020" height="722" alt=""><span><small>想把人聚起來</small><b>市集及活動企劃</b><i>主題、動線、攤位與現場物料一起想。</i></span></a>
+        <a class="need" href="#services/marketing"><img src="assets/v-message.jpg" width="1020" height="722" alt=""><span><small>想讓人聽懂、記得</small><b>整合行銷</b><i>一個主張，各個管道說得一致。</i></span></a>
+        <a class="need" href="#services/print"><img src="assets/v-visible.jpg" width="1020" height="722" alt=""><span><small>想讓理念看得見</small><b>印刷製作・網站建置</b><i>拿得到的物件，加上找得到的網站。</i></span></a>
+        <a class="need" href="#services/system"><img src="assets/v-sustain.jpg" width="1020" height="722" alt=""><span><small>想讓事情持續運轉</small><b>數位系統・里民小幫手</b><i>通報、公告與預約，不再靠記性。</i></span></a>
+      </div>
+      <div class="wide">
+        <div><h3>不只一件事？交給專案整合</h3><p>需求橫跨好幾項時，由一個窗口排順序、盯確認點。</p></div>
+        <a class="btn solid" href="#services/integrate">了解專案整合</a>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap" style="text-align:center">
+      <h2><span class="nb">看看幾種</span><span class="nb">可能的做法</span></h2>
+      <p>四個虛構情境，示範服務如何搭配。</p>
+      <a class="btn" href="#cases">看案例示意</a>
+    </div>
+  </section>
+</div>
+
+<div class="view" data-view="services" data-title="服務">
+  <section>
+    <div class="wrap">
+      <span class="kicker">服務</span>
+      <h1>依您要解決的事安排</h1>
+      <p class="lead">可承接範圍、品項、交期與費用，皆以確認後的清單為準。</p>
+      <div class="jump" style="margin-bottom:26px"><a href="#services/market">市集活動</a><a href="#services/marketing">整合行銷</a><a href="#services/print">印刷製作</a><a href="#services/web">網站建置</a><a href="#services/system">數位系統</a><a href="#services/integrate">專案整合</a></div>
+
+      <article class="service" id="svc-market">
+        <figure><img src="assets/v-gather.jpg" width="1020" height="722" alt="合成示意：市集攤位前聚集的人群"></figure>
+        <div>
+          <p class="problem">「想辦一場讓大家願意停下來的活動」</p>
+          <h2>市集及活動企劃</h2>
+          <p>熱鬧不是目的。先想清楚希望誰來、來了做什麼、走的時候記得什麼，再決定攤位與節目。</p>
+          <div class="cols">
+            <div class="box"><h4>可以一起處理</h4><ul><li>活動主題與目標設定</li><li>場地動線與攤位配置</li><li>招商聯繫與流程安排</li><li>現場視覺與物料整合</li></ul></div>
+            <div class="box"><h4>方便的話先準備</h4><ul><li>預計日期與地點</li><li>想邀請的對象</li><li>預算範圍</li><li>主辦單位既有資源</li></ul></div>
+          </div>
+          <p class="note">場地申請、保險與安全規範由何方辦理，需事先約定。</p>
+          <a class="btn solid" href="#inquiry/market">詢問活動企劃</a>
+        </div>
+      </article>
+
+      <article class="service" id="svc-marketing">
+        <figure><img src="assets/v-message.jpg" width="1020" height="722" alt="合成示意：攤位前的主題看板與駐足的人"></figure>
+        <div>
+          <p class="problem">「做了很多，可是沒人說得出我們在做什麼」</p>
+          <h2>整合行銷</h2>
+          <p>先把一句話講清楚，再讓社群、網站、現場與印刷品說同一件事。不追求到處都有聲音，追求對的人聽得懂。</p>
+          <div class="cols">
+            <div class="box"><h4>可以一起處理</h4><ul><li>定位與主要訊息整理</li><li>內容主題與發布節奏</li><li>線上線下素材一致化</li><li>成效觀察項目約定</li></ul></div>
+            <div class="box"><h4>方便的話先準備</h4><ul><li>目前使用的管道</li><li>最想被記得的一件事</li><li>過去做過、有效或無效的嘗試</li><li>可授權使用的素材</li></ul></div>
+          </div>
+          <p class="note">不保證觸及、流量或銷售數字。廣告投放費用的計算方式，於洽談時確認。</p>
+          <a class="btn solid" href="#inquiry/marketing">詢問整合行銷</a>
+        </div>
+      </article>
+
+      <article class="service" id="svc-visible">
+        <figure><img src="assets/v-visible.jpg" width="1020" height="722" alt="合成示意：傳單、名片、色票與網頁畫面排在桌上"></figure>
+        <div>
+          <p class="problem">「想法很好，但看不到、找不到」</p>
+          <h2>讓理念看得見</h2>
+          <div class="sub" id="svc-print" style="margin-top:0">
+            <h3>印刷製作</h3>
+            <p>名片、DM、海報、旗幟、布條與客製小物。先問放在哪裡、給誰看、用多久，再選材質。</p>
+            <table>
+              <thead><tr><th>品項</th><th>常見尺寸舉例</th><th>需確認</th></tr></thead>
+              <tbody>
+                <tr><td>名片</td><td>90 × 54 mm</td><td>紙材、加工</td></tr>
+                <tr><td>海報</td><td>A2／A1</td><td>張貼環境</td></tr>
+                <tr><td>旗幟</td><td>60 × 150 cm 起</td><td>布料、底座</td></tr>
+                <tr><td>布條</td><td>70 × 300 cm 起</td><td>固定方式</td></tr>
+              </tbody>
+            </table>
+            <p class="note">選舉期間的旗幟、布條與宣傳小物，僅提供中立的規格製作，不含政治宣傳內容企劃或選民分析。</p>
+            <a class="btn solid" href="#inquiry/print">詢問印刷製作</a>
+          </div>
+          <div class="sub" id="svc-web">
+            <h3>網站建置</h3>
+            <p>讓訪客很快知道您是誰、能幫什麼、怎麼聯絡。形象網站、活動頁、舊站改版與詢問入口，手機畫面優先規劃。</p>
+            <p class="note">網域與主機等第三方費用，於洽談時確認。</p>
+            <a class="btn solid" href="#inquiry/web">詢問網站建置</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="service" id="svc-system">
+        <figure><img src="assets/v-sustain.jpg" width="1020" height="722" alt="合成示意：手機上的里民小幫手畫面與待辦清單"></figure>
+        <div>
+          <p class="problem">「同樣的事一問再問，還怕漏掉」</p>
+          <h2>數位系統</h2>
+          <p>活動辦完，關係才開始。把詢問、通報與預約整理成順手的流程，讓紀錄留得住。</p>
+          <div class="cols">
+            <div class="box"><h4>里民小幫手</h4><ul><li>公告與常見事項查詢</li><li>問題通報與處理紀錄</li></ul></div>
+            <div class="box"><h4>其他工具</h4><ul><li>LINE 官方帳號規劃</li><li>預約與名單管理</li></ul></div>
+          </div>
+          <p class="note">涉及個人資料時，蒐集範圍與保存方式需事先約定。</p>
+          <a class="btn solid" href="#inquiry/system">詢問數位系統</a>
+        </div>
+      </article>
+
+      <article class="service" id="svc-integrate">
+        <figure><img src="assets/case-district.jpg" width="1020" height="638" alt="合成示意：俯瞰多個攤位由金線串聯"></figure>
+        <div>
+          <p class="problem">「事情牽來牽去，不知道先做哪一個」</p>
+          <h2>專案整合</h2>
+          <p>把目標拆成項目，分出現在要做的與之後再說的，安排確認點，由單一窗口回覆進度。超出能力範圍的部分，會先說清楚。</p>
+          <div class="cols">
+            <div class="box"><h4>需求評估</h4><ul><li>盤點現況與資源</li><li>排出優先順序</li><li>指出限制與風險</li></ul></div>
+            <div class="box"><h4>協調執行</h4><ul><li>統一視覺與文字</li><li>安排分工與時程</li><li>彙整進度與待決事項</li></ul></div>
+          </div>
+          <a class="btn solid" href="#inquiry/integrate">詢問專案整合</a>
+        </div>
+      </article>
+    </div>
+  </section>
+</div>
+
+<div class="view" data-view="cases" data-title="案例示意">
+  <section>
+    <div class="wrap">
+      <span class="kicker">案例示意</span>
+      <h1><span class="nb">同一個問題，</span><span class="nb">常常不只一種解法</span></h1>
+      <p class="lead"><b>以下全部是虛構情境與電腦合成圖</b>，不是實際客戶、作品或成效。</p>
+      <div class="cases">
+        <article class="case"><figure><img src="assets/case-market.jpg" width="1020" height="638" alt="合成示意：兩個攤位與逛市集的人"><figcaption>示意・非實績</figcaption></figure><div class="body"><h3>社區想辦第一場週末市集</h3><span class="tag">市集活動</span><span class="tag">印刷製作</span><dl><dt>卡住的地方</dt><dd>有熱心的人，沒有分工表；攤位、指示牌與宣傳各自進行。</dd><dt>可能的做法</dt><dd>先定主題與動線，用同一套視覺做布條、指示牌與攤卡，活動後整理回饋。</dd></dl></div></article>
+        <article class="case"><figure><img src="assets/case-farm.jpg" width="1020" height="638" alt="合成示意：單一農產攤位與兩位訪客"><figcaption>示意・非實績</figcaption></figure><div class="body"><h3>小農有好東西，卻說不清楚</h3><span class="tag">整合行銷</span><span class="tag">網站建置</span><dl><dt>卡住的地方</dt><dd>包裝、攤位、社群各說各話，客人記不得品牌。</dd><dt>可能的做法</dt><dd>整理一句主要訊息與產地故事，延伸到攤卡、包裝貼紙與簡單網站。</dd></dl></div></article>
+        <article class="case"><figure><img src="assets/case-district.jpg" width="1020" height="638" alt="合成示意：俯瞰五個攤位由金線串聯"><figcaption>示意・非實績</figcaption></figure><div class="body"><h3>幾家店想一起做生意</h3><span class="tag">專案整合</span><span class="tag">市集活動</span><span class="tag">整合行銷</span><dl><dt>卡住的地方</dt><dd>大家都想合作，但沒人有空當召集人。</dd><dt>可能的做法</dt><dd>設計一條串聯路線與共同識別，分工、費用分攤與時程寫在同一張清單。</dd></dl></div></article>
+        <article class="case"><figure><img src="assets/v-sustain.jpg" width="1020" height="722" alt="合成示意：里民小幫手手機畫面"><figcaption>示意・非實績</figcaption></figure><div class="body"><h3>里辦公處的通報靠紙條與記憶</h3><span class="tag">數位系統</span><dl><dt>卡住的地方</dt><dd>里民不知道有沒有收到，承辦人不知道處理到哪。</dd><dt>可能的做法</dt><dd>盤點現行流程後，以里民小幫手整理公告與通報入口，讓狀態看得到。</dd></dl></div></article>
+      </div>
+      <div class="btns" style="justify-content:center"><a class="btn solid" href="#inquiry">我的情況不太一樣</a></div>
+    </div>
+  </section>
+</div>
+
+<div class="view" data-view="about" data-title="品牌理念">
+  <section>
+    <div class="wrap story">
+      <div>
+        <span class="kicker">品牌理念</span>
+        <h1><span class="nb">讓光照見方向，</span><span class="nb">讓資源匯流</span></h1>
+        <p><b>光</b>是旭日，代表希望；<b>川</b>是川流，代表連結；<b>集</b>是聚集，把人與資源帶到一起。扇子一揮，有推動之意：想法不停在紙上，而是往前走。</p>
+        <p>我們是整合服務團隊。市集與活動是其中一種場景，行銷、印刷、網站與系統工具，同樣是讓事情流動起來的方法。</p>
+        <p class="lead">不只讓理念被看見，更要讓理念產生改變。</p>
+              </div>
+      <figure class="emblem"><img src="assets/logo.png" width="662" height="640" alt="光川集標誌"></figure>
+    </div>
+  </section>
+  <section class="tint">
+    <div class="wrap">
+      <h2>三個做事原則</h2>
+      <div class="values">
+        <div class="box"><h3>看現場</h3><p>不憑想像下處方。先聽、先看，再提做法。</p></div>
+        <div class="box"><h3>講清楚</h3><p>做什麼、不做什麼、誰負責，動工前寫下來。</p></div>
+        <div class="box"><h3>看改變</h3><p>熱鬧之後，回頭問一句：有沒有比較好？</p></div>
+      </div>
+      <h2 style="margin-top:40px">品牌色</h2>
+      <div class="swatches"><div class="sw"><i style="background:#f4f1e8"></i>暖米白<br>#F4F1E8</div><div class="sw"><i style="background:#c89b3c"></i>策略金<br>#C89B3C</div><div class="sw"><i style="background:#1f4d3a"></i>森林綠<br>#1F4D3A</div></div>
+    </div>
+  </section>
+</div>
+
+<div class="view" data-view="inquiry" data-title="詢價">
+  <section>
+    <div class="wrap">
+      <span class="kicker">模擬詢價</span>
+      <h1><span class="nb">把想改變的事，</span><span class="nb">先寫成一頁</span></h1>
+      <p class="lead">勾選後產生需求摘要。<b>本頁不儲存、也不送出任何內容</b>，請勿填寫真實個人資料。</p>
+      <form id="form" novalidate>
+        <fieldset>
+          <legend>① 想詢問哪些服務？（可複選）</legend>
+          <div class="pick">
+            <label class="opt"><input type="checkbox" name="cat" value="market"><span><b>市集活動</b><small>企劃、動線、招商</small></span></label>
+            <label class="opt"><input type="checkbox" name="cat" value="marketing"><span><b>整合行銷</b><small>訊息、內容、素材</small></span></label>
+            <label class="opt"><input type="checkbox" name="cat" value="print"><span><b>印刷製作</b><small>名片、旗幟、小物</small></span></label>
+            <label class="opt"><input type="checkbox" name="cat" value="web"><span><b>網站建置</b><small>新站、改版、活動頁</small></span></label>
+            <label class="opt"><input type="checkbox" name="cat" value="system"><span><b>數位系統</b><small>里民小幫手、預約</small></span></label>
+            <label class="opt"><input type="checkbox" name="cat" value="integrate"><span><b>專案整合</b><small>還理不出順序</small></span></label>
+          </div>
+          <p class="error" id="error" role="alert" hidden>請至少勾選一項服務。</p>
+        </fieldset>
+
+        <fieldset data-detail="market" data-name="市集及活動企劃" hidden><legend>市集及活動企劃</legend>
+          <div class="checks"><label><input type="checkbox" value="主題市集">主題市集</label><label><input type="checkbox" value="社區活動">社區活動</label><label><input type="checkbox" value="品牌快閃">品牌快閃</label><label><input type="checkbox" value="招商聯繫">招商聯繫</label></div>
+          <label class="field">預估規模<select data-q="規模"><option>還不確定</option><option>10 攤以內</option><option>10–30 攤</option><option>30 攤以上</option></select></label>
+        </fieldset>
+        <fieldset data-detail="marketing" data-name="整合行銷" hidden><legend>整合行銷</legend>
+          <div class="checks"><label><input type="checkbox" value="定位整理">定位整理</label><label><input type="checkbox" value="社群內容">社群內容</label><label><input type="checkbox" value="活動宣傳">活動宣傳</label><label><input type="checkbox" value="素材一致化">素材一致化</label></div>
+          <label class="field">目前狀況<select data-q="現況"><option>還不確定</option><option>剛起步</option><option>有在做但零散</option><option>想重新整理</option></select></label>
+        </fieldset>
+        <fieldset data-detail="print" data-name="印刷製作" hidden><legend>印刷製作</legend>
+          <div class="checks"><label><input type="checkbox" value="名片">名片</label><label><input type="checkbox" value="DM／摺頁">DM／摺頁</label><label><input type="checkbox" value="海報">海報</label><label><input type="checkbox" value="旗幟">旗幟</label><label><input type="checkbox" value="布條／帆布">布條／帆布</label><label><input type="checkbox" value="客製小物">客製小物</label></div>
+          <label class="field">大約數量<select data-q="數量"><option>還不確定</option><option>100 份以內</option><option>100–500 份</option><option>500 份以上</option></select></label>
+        </fieldset>
+        <fieldset data-detail="web" data-name="網站建置" hidden><legend>網站建置</legend>
+          <div class="checks"><label><input type="checkbox" value="形象網站">形象網站</label><label><input type="checkbox" value="活動頁">活動頁</label><label><input type="checkbox" value="舊站改版">舊站改版</label></div>
+          <label class="field">目前素材<select data-q="素材"><option>還不確定</option><option>大致齊全</option><option>只有一部分</option><option>從零開始</option></select></label>
+        </fieldset>
+        <fieldset data-detail="system" data-name="數位系統" hidden><legend>數位系統</legend>
+          <div class="checks"><label><input type="checkbox" value="里民小幫手">里民小幫手</label><label><input type="checkbox" value="LINE 官方帳號">LINE 官方帳號</label><label><input type="checkbox" value="預約管理">預約管理</label></div>
+          <label class="field">現在怎麼處理<select data-q="現況"><option>還不確定</option><option>電話與私訊</option><option>紙本或試算表</option><option>已有系統想調整</option></select></label>
+        </fieldset>
+        <fieldset data-detail="integrate" data-name="專案整合" hidden><legend>專案整合</legend>
+          <div class="checks"><label><input type="checkbox" value="新單位啟用">新單位啟用</label><label><input type="checkbox" value="活動籌備">活動籌備</label><label><input type="checkbox" value="品牌整理">品牌整理</label></div>
+        </fieldset>
+
+        <fieldset>
+          <legend>② 時間與想達成的改變</legend>
+          <div class="two">
+            <label class="field">希望完成時間<select id="when"><option>還不確定</option><option>一個月內</option><option>三個月內</option><option>半年內</option></select></label>
+            <label class="field">預算狀態<select id="budget"><option>還沒有想法</option><option>有大致範圍</option><option>需要先看建議方案</option></select></label>
+          </div>
+          <label class="field">希望事情有什麼不同？（選填，請勿填個資）<textarea id="memo" rows="3" maxlength="500" placeholder="例：希望市集結束後，鄰居記得這幾家店。"></textarea></label>
+        </fieldset>
+        <button class="btn solid" type="submit">產生需求摘要</button>
+        <button class="btn" type="reset">清空重填</button>
+      </form>
+      <div id="result" hidden tabindex="-1">
+        <h2>您的需求摘要</h2>
+        <pre id="summary"></pre>
+        <p class="note"><b>沒有任何資料被送出。</b>本網站目前不收件。</p>
+        <button class="btn solid" type="button" id="copy">複製摘要</button> <span id="copied" role="status"></span>
+      </div>
+    </div>
+  </section>
+</div>
+</main>
+
+<footer>
+  <div class="wrap two">
+    <div>
+      <p><span class="brand"><img src="assets/logo.png" width="662" height="640" alt="光川集"></span></p>
+      <p>新世代整合策略團隊<br>洞察局勢・整合資源・創造影響</p>
+      <p class="note">場景圖像皆為電腦合成示意</p>
+    </div>
+    <p class="note" style="align-self:center">聯絡方式、服務地區與時間、收費方式尚未公布。</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  'use strict';
+  var $ = function(s, r){ return (r || document).querySelector(s); };
+  var $$ = function(s, r){ return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
+  var form = $('#form'), result = $('#result');
+  function checked(){ return $$('input[name="cat"]:checked').map(function(i){ return i.value; }); }
+  function sync(){
+    var on = checked();
+    $$('[data-detail]').forEach(function(f){ f.hidden = on.indexOf(f.dataset.detail) < 0; });
+    if (on.length) $('#error').hidden = true;
+  }
+  form.addEventListener('change', function(){ sync(); result.hidden = true; });
+  form.addEventListener('input', function(){ result.hidden = true; });
+  form.addEventListener('reset', function(){ result.hidden = true; $('#error').hidden = true; setTimeout(sync, 0); });
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var on = checked();
+    if (!on.length){ $('#error').hidden = false; result.hidden = true; $('input[name="cat"]').focus(); return; }
+    var out = ['【光川集｜需求摘要（示意，未送出）】', '詢問服務：' + on.map(function(c){ return $('[data-detail="' + c + '"]').dataset.name; }).join('、'), ''];
+    on.forEach(function(c){
+      var f = $('[data-detail="' + c + '"]');
+      var items = $$('input:checked', f).map(function(i){ return i.value; });
+      out.push('■ ' + f.dataset.name, '　項目：' + (items.length ? items.join('、') : '尚未指定'));
+      $$('select', f).forEach(function(s){ out.push('　' + s.dataset.q + '：' + s.value); });
+    });
+    out.push('', '希望完成時間：' + $('#when').value, '預算狀態：' + $('#budget').value, '希望的改變：' + ($('#memo').value.trim() || '未填'), '', '待洽談確認：可承接範圍、交期與費用。');
+    $('#summary').textContent = out.join('\n');
+    $('#copied').textContent = '';
+    result.hidden = false;
+    result.focus({preventScroll:true});
+    result.scrollIntoView();
+  });
+  $('#copy').addEventListener('click', function(){
+    var text = $('#summary').textContent, msg = $('#copied');
+    function fallback(){
+      var r = document.createRange(); r.selectNodeContents($('#summary'));
+      var s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
+      msg.textContent = '已選取文字，請手動複製。';
+    }
+    if (navigator.clipboard) navigator.clipboard.writeText(text).then(function(){ msg.textContent = '已複製到剪貼簿。'; }, fallback);
+    else fallback();
+  });
+  var views = $$('.view'), first = true;
+  function route(){
+    var parts = location.hash.slice(1).split('/');
+    var name = parts[0] || 'home', sub = parts[1];
+    if (name === 'main') { $('#main').focus(); return; }
+    if (!views.some(function(v){ return v.dataset.view === name; })) name = 'home';
+    views.forEach(function(v){
+      v.hidden = v.dataset.view !== name;
+      if (!v.hidden) document.title = v.dataset.title + '｜光川集';
+    });
+    $$('[data-nav]').forEach(function(a){
+      if (a.dataset.nav === name) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
+    });
+    if (name === 'inquiry' && sub){
+      var want = sub.split('+');
+      $$('input[name="cat"]').forEach(function(i){ i.checked = want.indexOf(i.value) >= 0; });
+      result.hidden = true; sync();
+    }
+    var target = name === 'services' && sub ? document.getElementById('svc-' + sub) : null;
+    if (target) target.scrollIntoView(); else window.scrollTo(0, 0);
+    if (!first) $('#main').focus({preventScroll:true});
+    first = false;
+  }
+  window.addEventListener('hashchange', route);
+  document.addEventListener('click', function(e){
+    var a = e.target.closest('a[href^="#"]');
+    if (a && a.getAttribute('href') === location.hash && !a.classList.contains('skip')) route();
+  });
+  route();
+})();
+</script>
+</body>
+</html>
